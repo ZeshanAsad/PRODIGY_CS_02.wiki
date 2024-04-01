@@ -22,4 +22,4 @@ This Image Encryption Tool was created by [Zeeshan Asad](https://www.linkedin.co
 
 ### License
 
-This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_01PRODIGY_CS_02/blob/main/LICENSE), allowing for free use, modification, and distribution.
+This project is licensed under the [MIT License](https://github.com/ZeshanAsad/PRODIGY_CS_02/blob/main/LICENSE), allowing for free use, modification, and distribution.
